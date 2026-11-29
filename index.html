@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a front-end developer: selected work, skills, and services.">
+  <meta name="theme-color" content="#0a1216">
+  <title>Nova | Developer Portfolio</title>
+  <!-- All colors, spacing, and fonts are variables at the top of css/style.css -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- HEADER: site name and navigation. Add a link here when you add a section. -->
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="#top">Alex Morgan</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO: the first thing visitors see -->
+    <section id="top" class="hero container" aria-labelledby="hero-title">
+      <p class="status"><span class="dot" aria-hidden="true"></span>Open to freelance projects</p>
+      <h1 id="hero-title">I build fast, accessible websites that feel considered.</h1>
+      <p class="lead">I work with HTML, CSS, and JavaScript to turn designs into responsive, maintainable products that load quickly and read clearly on every screen.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn ghost" href="mailto:hello@example.com">Email me</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div>
+        <p>I care about the details people feel but rarely notice: spacing, loading speed, keyboard access, and code the next developer can read.</p>
+        <p>Replace this text with your own story: where you work, what you enjoy building, and how you like to collaborate.</p>
+        <ul class="facts">
+          <li>Based in your city</li>
+          <li>4 years of experience</li>
+          <li>Available from next month</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS: one <div> per group. Copy a block to add another. -->
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl class="rows">
+        <div><dt>Languages</dt><dd>HTML, CSS, JavaScript, TypeScript</dd></div>
+        <div><dt>Frameworks and tools</dt><dd>React, Vite, Git, Figma</dd></div>
+        <div><dt>Practices</dt><dd>Responsive design, accessibility, performance</dd></div>
+      </dl>
+    </section>
+
+    <!-- PROJECTS: copy one <article class="project"> block to add a project.
+         To use a screenshot, replace the <div class="thumb"> line with:
+         <img class="thumb" src="images/your-file.jpg" alt="Project name screenshot" loading="lazy"> -->
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <div>
+        <article class="project">
+          <div class="thumb" aria-hidden="true">H</div>
+          <div>
+            <h3><a href="https://example.com" target="_blank" rel="noreferrer">Harbor</a></h3>
+            <p>A booking dashboard for a small ferry company, with live availability and a clear mobile checkout.</p>
+            <p class="tags">React, TypeScript, REST API</p>
+            <a class="source" href="https://github.com/your-username/harbor" target="_blank" rel="noreferrer">View source</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="thumb" aria-hidden="true">F</div>
+          <div>
+            <h3><a href="https://example.com" target="_blank" rel="noreferrer">Field Notes</a></h3>
+            <p>A reading app that saves highlights on the device and keeps working offline.</p>
+            <p class="tags">JavaScript, localStorage</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="thumb" aria-hidden="true">L</div>
+          <div>
+            <h3>Lumen</h3>
+            <p>A marketing site for a lighting studio with an image-led layout and quick load times.</p>
+            <p class="tags">HTML, CSS, JavaScript</p>
+            <a class="source" href="https://github.com/your-username/lumen" target="_blank" rel="noreferrer">View source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section container" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <dl class="rows">
+        <div><dt>Website design and build</dt><dd>Portfolio and business sites that look sharp on phones, tablets, and desktops.</dd></div>
+        <div><dt>Web app development</dt><dd>Interactive interfaces in JavaScript or React, connected to your API.</dd></div>
+        <div><dt>Performance and accessibility</dt><dd>Audits and fixes that make existing sites faster and easier to use.</dd></div>
+      </dl>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let's work together</h2>
+      <p class="lead">Have a project in mind? Tell me what you need and I will reply within two working days.</p>
+      <a class="email" href="mailto:hello@example.com">hello@example.com</a>
+      <ul class="socials">
+        <li><a href="https://github.com/your-username" target="_blank" rel="noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noreferrer">LinkedIn</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>© 2026 Alex Morgan. All rights reserved.</p></div>
+  </footer>
+</body>
+</html>
